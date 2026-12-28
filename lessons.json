@@ -1,0 +1,33 @@
+{
+ "_note": "Addresses the shelves page (vault.js) uses. Edit here, no page rebuild needed. lessons maps a deck's widgetKey to its lesson address; anyDeck is one lesson holding a draw for every deck (leave empty until it exists); free lists decks with an open draw page.",
+ "signIn": "https://decks.tweakyourgeek.net/the-deck-shoppe/session/new",
+ "join": "https://decks.tweakyourgeek.net/deck-shoppe",
+ "free": [
+  "gratitude",
+  "self-love",
+  "positivity-jar"
+ ],
+ "anyDeck": "",
+ "lessons": {
+  "anxiety": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/anxiety",
+  "birth": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/birth",
+  "business": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/business",
+  "creativity": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/creativity",
+  "fitness": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/fitness",
+  "funny": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/funny",
+  "gratitude": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/gratitude",
+  "growth-mindset": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/growth-mindset",
+  "habits": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/habits",
+  "healthy-eating": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/healthy-eating",
+  "love": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/love",
+  "manifestation": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/manifestation",
+  "mindfulness": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/mindfulness",
+  "new-mama": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/new-mama",
+  "positive-thought": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/positive-thought",
+  "purpose": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/purpose",
+  "reflection": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/reflection",
+  "self-care": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/self-care",
+  "self-love": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/self-love",
+  "sweet": "https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/sweet"
+ }
+}
