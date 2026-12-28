@@ -64,6 +64,28 @@
   ]
  },
  {
+  "id": "rec4cBSuZatnBcYV7",
+  "name": "Sarcastic Affirmation Cards",
+  "theme": "Sarcastic",
+  "widgetKey": "sarcastic",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/1gm2xs7t4p74g6145pe919d0yett",
+  "added": "2026-12-28",
+  "swatches": [
+   "#fde3ca",
+   "#c18e73",
+   "#8b5450"
+  ],
+  "spotlight": false,
+  "dropMonth": "2026-12",
+  "exclusive": false,
+  "pairsWith": [
+   "Funny Affirmation Cards",
+   "Self Love Affirmation Cards"
+  ]
+ },
+ {
   "id": "rec5ed3bKMjlfl8LN",
   "name": "Gratitude Affirmation Cards",
   "theme": "Gratitude",
