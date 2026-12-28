@@ -20,7 +20,7 @@
     join: 'https://decks.tweakyourgeek.net/deck-shoppe',
     free: ['gratitude','self-love','positivity-jar'],   // open draw pages for everyone
     anyDeck: '',                                        // one lesson holding a draw for every deck (members); empty = not built yet
-    lessons: {}                                         // widgetKey -> full lesson address
+    lessons: Object.fromEntries('anxiety birth business creativity fitness funny gratitude growth-mindset habits healthy-eating love manifestation mindfulness new-mama positive-thought purpose reflection self-care self-love sweet'.split(' ').map(k=>[k,'https://decks.tweakyourgeek.net/the-deck-shoppe/lessons/'+k]))  // widgetKey -> lesson address; lessons.json overrides
   };
   try { const r = await fetch('https://raw.githubusercontent.com/tweakyourgeek/affirmation-vault-data/main/lessons.json', {cache:'no-store'}); if (r.ok) { const j = await r.json(); CFG = {...CFG, ...j, lessons:{...CFG.lessons, ...(j.lessons||{})}}; } } catch {}
   const SIGN_IN = CFG.signIn, ANY_DECK_LESSON = CFG.anyDeck;
