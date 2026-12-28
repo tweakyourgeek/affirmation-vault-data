@@ -14,6 +14,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Manifestation Affirmation Cards",
    "Growth Mindset Affirmation Cards"
@@ -35,6 +36,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Mindfulness Affirmation Cards",
    "Gratitude Affirmation Cards"
@@ -55,6 +57,7 @@
   ],
   "spotlight": true,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Self Care Affirmation Cards",
    "Love Affirmation Cards"
@@ -75,9 +78,32 @@
   ],
   "spotlight": false,
   "dropMonth": "2026-11",
+  "exclusive": false,
   "pairsWith": [
    "Positive Thought Affirmation Cards",
    "Reflection Affirmation Cards"
+  ]
+ },
+ {
+  "id": "rec6woVwrztcfkCz9",
+  "name": "Caregiver Affirmation Cards",
+  "theme": "Caregiver",
+  "widgetKey": "caregiver",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/s7037dctaxnug5cij051252e9vj7",
+  "added": "2026-12-28",
+  "swatches": [
+   "#f3e6df",
+   "#a97b6e",
+   "#7a5348"
+  ],
+  "spotlight": false,
+  "dropMonth": "2026-12",
+  "exclusive": false,
+  "pairsWith": [
+   "Self Care Affirmation Cards",
+   "Gratitude Affirmation Cards"
   ]
  },
  {
@@ -95,6 +121,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Wheel of the Year Altar Cards",
    "Goddess Correspondence Cards"
@@ -116,6 +143,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Love Affirmation Cards",
    "Funny Affirmation Cards"
@@ -137,6 +165,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Purpose Affirmation Cards",
    "Funny Affirmation Cards"
@@ -158,6 +187,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Healthy Eating Affirmation Cards",
    "Habits Affirmation Cards"
@@ -178,9 +208,32 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Human Design Profile Cards",
    "Daily Reflection Prompt Cards"
+  ]
+ },
+ {
+  "id": "recCQ6VZPB7VwlhjR",
+  "name": "Self-Reflection Affirmations",
+  "theme": "Self-Reflection",
+  "widgetKey": "self-reflection",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/vso4vpdn4zdyxf0px8u78iqjz6mn",
+  "added": "2026-12-28",
+  "swatches": [
+   "#efe3ea",
+   "#8b5450",
+   "#c18e73"
+  ],
+  "spotlight": false,
+  "dropMonth": "2026-12",
+  "exclusive": false,
+  "pairsWith": [
+   "Reflection Affirmation Cards",
+   "Mindfulness Affirmation Cards"
   ]
  },
  {
@@ -199,6 +252,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Cosmic I AM Affirmation Cards",
    "Goddess Correspondence Cards"
@@ -219,9 +273,32 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Libra Season Reflection Prompts",
    "Mindfulness Affirmation Cards"
+  ]
+ },
+ {
+  "id": "recFgqzR1ZszLkBU3",
+  "name": "Gratitude Jar Prompt Cards",
+  "theme": "Gratitude Jar",
+  "widgetKey": "gratitude-jar",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/k7adi5q5mad4seypglzi4r0rsmk2",
+  "added": "2026-12-28",
+  "swatches": [
+   "#fff9ea",
+   "#c67f4b",
+   "#e3f6fb"
+  ],
+  "spotlight": false,
+  "dropMonth": "2026-12",
+  "exclusive": false,
+  "pairsWith": [
+   "Gratitude Affirmation Cards",
+   "Reflection Affirmation Cards"
   ]
  },
  {
@@ -239,6 +316,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Self Care Affirmation Cards",
    "Shadow Work Cards"
@@ -259,6 +337,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Goddess Correspondence Cards",
    "Wheel of the Year Altar Cards"
@@ -279,6 +358,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "New Mama Affirmation Cards",
    "Birth Affirmation Cards"
@@ -299,6 +379,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Manifestation Affirmation Cards",
    "Business Mindset Affirmation Cards"
@@ -319,6 +400,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Imbolc Affirmation Cards",
    "Ritual & Bloom Beltane Cards"
@@ -339,6 +421,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Wheel of the Year Altar Cards",
    "Ritual & Bloom Beltane Cards"
@@ -360,6 +443,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Manifestation Affirmation Cards",
    "Reflection Affirmation Cards"
@@ -381,6 +465,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Purpose Affirmation Cards",
    "Business Affirmation Cards"
@@ -402,6 +487,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Gratitude Affirmation Cards",
    "Funny Affirmation Cards"
@@ -423,6 +509,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Fitness Affirmation Cards",
    "Habits Affirmation Cards"
@@ -444,6 +531,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Birth Affirmation Cards",
    "Self Care Affirmation Cards"
@@ -464,9 +552,32 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Goddess Correspondence Cards",
    "I AM Healing Affirmation Cards"
+  ]
+ },
+ {
+  "id": "recbAKBGtkYKN6ks7",
+  "name": "Burnout Recovery Affirmation Cards",
+  "theme": "Burnout Recovery",
+  "widgetKey": "burnout-recovery",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/g5plkj4vui68skfcdr9gw3hu0b2w",
+  "added": "2026-12-28",
+  "swatches": [
+   "#e4ebe6",
+   "#7e9a8a",
+   "#4f6a5c"
+  ],
+  "spotlight": false,
+  "dropMonth": "2026-12",
+  "exclusive": false,
+  "pairsWith": [
+   "Self Care Affirmation Cards",
+   "Anxiety Affirmation Cards"
   ]
  },
  {
@@ -485,6 +596,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Mindfulness Affirmation Cards",
    "Self Care Affirmation Cards"
@@ -506,6 +618,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Growth Mindset Affirmation Cards",
    "Fitness Affirmation Cards"
@@ -526,6 +639,7 @@
   ],
   "spotlight": false,
   "dropMonth": "2026-12",
+  "exclusive": false,
   "pairsWith": [
    "Renewal & Reflection Affirmation Cards",
    "Purpose Affirmation Cards"
@@ -546,6 +660,7 @@
   ],
   "spotlight": false,
   "dropMonth": "2026-12",
+  "exclusive": false,
   "pairsWith": [
    "Word of the Year Cards",
    "Reflection Affirmation Cards"
@@ -567,6 +682,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Shadow Work Cards",
    "Animal Wisdom Oracle Cards"
@@ -587,6 +703,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Enneagram Type Profile Cards",
    "Purpose Affirmation Cards"
@@ -608,6 +725,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Habits Affirmation Cards",
    "Business Affirmation Cards"
@@ -628,6 +746,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Cosmic I AM Affirmation Cards",
    "Self Love Affirmation Cards"
@@ -649,6 +768,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Sweet Affirmation Cards",
    "Positive Thought Affirmation Cards"
@@ -669,6 +789,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "I AM Affirmation Cards",
    "Abundance & Manifestation Affirmation Cards"
@@ -690,6 +811,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Self Love Affirmation Cards",
    "Anxiety Affirmation Cards"
@@ -710,6 +832,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Sweet Affirmation Cards",
    "Self Love Affirmation Cards"
@@ -730,9 +853,32 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Business Affirmation Cards",
    "Abundance & Manifestation Affirmation Cards"
+  ]
+ },
+ {
+  "id": "recu8Px6CQtP77fYG",
+  "name": "Positivity Jar Affirmations",
+  "theme": "Positivity Jar",
+  "widgetKey": "positivity-jar",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/2iptejm1dp2paogov8kg3rf6ab04",
+  "added": "2026-12-28",
+  "swatches": [
+   "#f4f0ea",
+   "#a0aea5",
+   "#6d7f74"
+  ],
+  "spotlight": false,
+  "dropMonth": "2026-12",
+  "exclusive": false,
+  "pairsWith": [
+   "Positive Thought Affirmation Cards",
+   "Self Love Affirmation Cards"
   ]
  },
  {
@@ -751,6 +897,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Anxiety Affirmation Cards",
    "Reflection Affirmation Cards"
@@ -771,9 +918,32 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "Daily Reflection Prompt Cards",
    "Love Affirmation Cards"
+  ]
+ },
+ {
+  "id": "reczAwMWDvSCF2ZPf",
+  "name": "Philanthropy Affirmations",
+  "theme": "Philanthropy",
+  "widgetKey": "philanthropy",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/sa60j85eucr8546z6vbmcfmxi15x",
+  "added": "2026-12-28",
+  "swatches": [
+   "#f6e7c8",
+   "#b07d3a",
+   "#8a5f22"
+  ],
+  "spotlight": false,
+  "dropMonth": "2026-12",
+  "exclusive": false,
+  "pairsWith": [
+   "Purpose Affirmation Cards",
+   "Gratitude Affirmation Cards"
   ]
  },
  {
@@ -792,6 +962,7 @@
   ],
   "spotlight": false,
   "dropMonth": "",
+  "exclusive": false,
   "pairsWith": [
    "New Mama Affirmation Cards",
    "Anxiety Affirmation Cards"
