@@ -45,10 +45,10 @@
 
 /* Storefront: the art sits alone, the hanging sign carries every word */
 .shopfront{padding-bottom:6px}
-.stage{position:relative;overflow:hidden;aspect-ratio:16/8;max-height:600px;width:100%;background:var(--plum)}
-.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 4%;transform-origin:62% 40%;animation:kb 40s ease-in-out infinite alternate}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
-.sign{position:relative;z-index:2;width:min(580px,calc(100% - 32px));margin:-84px 0 0 clamp(16px,5cqw,76px);padding:22px 26px 22px;border-radius:12px;color:#fff9ef;background:linear-gradient(180deg,color-mix(in srgb,var(--plum) 84%,#1b0f1f),color-mix(in srgb,var(--plum) 92%,#120a14));border:2px solid var(--gold);box-shadow:inset 0 0 0 4px color-mix(in srgb,var(--plum) 90%,#000),0 14px 28px #1d102244;transform-origin:50% -46px}
+.stage{position:relative;overflow:hidden;aspect-ratio:1792/480;width:100%;background:#fbefe6}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.stage:after{content:'';position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,var(--paper))}
+.sign{position:relative;z-index:2;width:min(580px,calc(100% - 32px));margin:clamp(-70px,-4cqw,-24px) 0 0 clamp(16px,5cqw,76px);padding:22px 26px 22px;border-radius:12px;color:#fff9ef;background:linear-gradient(180deg,color-mix(in srgb,var(--plum) 84%,#1b0f1f),color-mix(in srgb,var(--plum) 92%,#120a14));border:2px solid var(--gold);box-shadow:inset 0 0 0 4px color-mix(in srgb,var(--plum) 90%,#000),0 14px 28px #1d102244;transform-origin:50% -46px}
 .sign:before,.sign:after{content:'';position:absolute;top:-46px;width:3px;height:46px;background:linear-gradient(var(--gold),#a9843f);border-radius:2px}.sign:before{left:15%}.sign:after{right:15%}
 .sign.swing{animation:swing 2.8s ease-out 1}
 @keyframes swing{0%{transform:rotate(-2.4deg)}18%{transform:rotate(1.7deg)}36%{transform:rotate(-1.1deg)}55%{transform:rotate(.6deg)}75%{transform:rotate(-.25deg)}100%{transform:rotate(0)}}
@@ -60,7 +60,7 @@
 .pager{display:flex;align-items:center;gap:8px;font-size:14px}.pager .round{width:38px;height:38px;padding:0;border-color:#fff8;color:#fff;background:transparent}
 .primary,.secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:30px;padding:11px 22px;text-decoration:none;font-weight:500;border:1px solid var(--plum)}
 .secondary{background:transparent;color:var(--plum)}
-@media (prefers-reduced-motion:reduce){.stage img,.sign.swing{animation:none}}
+@media (prefers-reduced-motion:reduce){.sign.swing{animation:none}}
 
 /* Finding decks */
 .main{padding-block:10px 45px}
@@ -115,7 +115,7 @@
 .useBand{background:#2b2230;color:#f4ede6;padding:clamp(28px,5cqw,64px) clamp(18px,4.5cqw,76px) 18px;margin-top:10px}.useInner{display:grid;grid-template-columns:minmax(170px,240px) 1fr;gap:clamp(20px,4cqw,56px);max-width:1180px;margin:auto}.useMark{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:6px}.useBy{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.75}.useName{font:600 clamp(30px,3.4cqw,42px)/1.02 var(--serif);margin:6px 0 4px}.useLib{font:italic 18px/1.2 var(--serif);opacity:.85}.useBand h2{font:600 clamp(28px,3.2cqw,40px)/1.1 var(--serif);margin:0 0 8px;color:#fff9ef}.useLead{margin:0 0 22px;opacity:.85;max-width:60ch}.useGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px 26px}.useGrid>div{border-top:1px solid #ffffff2e;padding-top:14px}.useGrid p{margin:10px 0 0;font-size:14.5px;line-height:1.55;opacity:.9}.useTag{display:inline-block;font:700 11px/1 var(--sans);letter-spacing:.09em;text-transform:uppercase;padding:6px 8px;border-radius:4px;color:#fff}.t1{background:#6f8a6a}.t2{background:#b06a52}.t3{background:#7a5a9a}.useFoot{max-width:1180px;margin:30px auto 0;border-top:1px solid #ffffff2e;padding-top:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;opacity:.8}.useFoot a{color:inherit}
 
 @container(max-width:700px){
-  .stage{aspect-ratio:16/10}.sign{margin-top:-46px;padding:18px 18px 16px;width:calc(100% - 24px);margin-left:12px}.sign:before,.sign:after{top:-30px;height:30px}.sign{transform-origin:50% -30px}
+  .stage{aspect-ratio:2/1}.sign{margin-top:-14px;padding:18px 18px 16px;width:calc(100% - 24px);margin-left:12px}.sign:before,.sign:after{top:-30px;height:30px}.sign{transform-origin:50% -30px}
   .path{grid-template-columns:1fr}.tygLogo img{height:30px}.brandWrap .brand{border-left:0;padding-left:0}
   .grid{grid-template-columns:1fr 1fr;gap:16px 10px}.rail{grid-auto-columns:62%}
   .sheetGrid{grid-template-columns:1fr}.useInner{grid-template-columns:1fr}
@@ -125,7 +125,7 @@
   .season{margin-inline:-6px}.cardName{font-size:21px}
 }`;
   root.innerHTML = `<style>${css}</style><div class="vault"><header class="bar"><div class="brandWrap"><a class="tygLogo" href="https://tweakyourgeek.net/shop/" target="_top" aria-label="Tweak Your Geek shop"><img src="https://tweakyourgeek.net/wp-content/uploads/2026/11/Tweak-Your-Geek-Transparent-Logo-1.png" alt="Tweak Your Geek"></a><div class="brand"><img class="fanIcon" alt="" width="34" height="34">The Deck Shoppe</div></div><div class="barActions"><label class="palette">Page colors <select class="seasonSelect"></select></label><a class="pill signIn" href="${SIGN_IN}" target="_top" hidden>Member sign-in</a><button class="pill favorites" aria-pressed="false">♡ Favorites</button></div></header><nav class="topnav" aria-label="Shop sections"></nav>
-<section class="shopfront" aria-label="Featured decks"><div class="stage"><img alt="The Deck Shoppe storefront, lamps glowing and shelves full of card decks" width="1672" height="941"></div><div class="sign"><div class="eyebrow featureLabel"></div><h1></h1><p class="signNote"></p><div class="signNav"><button class="primary heroOpen">See this deck</button><div class="pager"><button class="round previous" aria-label="Previous feature">‹</button><span class="position" aria-live="polite"></span><button class="round next" aria-label="Next feature">›</button></div></div></div></section>
+<section class="shopfront" aria-label="Featured decks"><div class="stage"><img alt="A wooden shelf of card decks in teal, green, purple, gold and rose, with plants, crystals and a lit candle" width="1792" height="480"></div><div class="sign"><div class="eyebrow featureLabel"></div><h1></h1><p class="signNote"></p><div class="signNav"><button class="primary heroOpen">See this deck</button><div class="pager"><button class="round previous" aria-label="Previous feature">‹</button><span class="position" aria-live="polite"></span><button class="round next" aria-label="Next feature">›</button></div></div></div></section>
 <main class="main"><div class="path"><div><b>1</b><strong>Pick a deck</strong><span>Search, or browse by theme.</span></div><div><b>2</b><strong>Open its lesson</strong><span>Decks tagged Lesson have their own page in your course, with the card draw, ideas for using the cards, and more.</span></div><div><b>3</b><strong>Draw a card</strong><span>Every other deck opens a card draw. Come back here any time.</span></div></div>
 <section class="find" id="v-find"><div class="sectionHead"><h2>Find a deck</h2></div><div class="searchbar"><input type="search" placeholder="Search decks…" aria-label="Search decks"><select class="themeSelect" aria-label="Filter by theme"></select><span class="count" role="status"></span></div><div class="views" role="group" aria-label="Show"><span class="label">Show:</span></div><h3 class="themesHead" id="v-themes">Browse by theme</h3><div class="tiles"></div></section>
 <section class="results" id="v-results" tabindex="-1" aria-label="Results" hidden><div class="sectionHead"><h2></h2><button class="clear">Clear filters</button></div><div class="grid"></div></section>
@@ -152,8 +152,8 @@
   if(!framed)$('.signIn').hidden=false;
 
   // ---- storefront ----
-  const HEROES=['storefront-winter','storefront-winter','storefront-spring','storefront-spring','storefront-spring','storefront-summer','storefront-summer','storefront-summer','storefront-autumn','storefront-autumn','storefront-autumn','storefront-holiday'];
-  $('.stage img').src=BASE+'heroes/'+HEROES[new Date().getMonth()]+'.webp';
+  // Storefront paintings (heroes/storefront-*.webp) stay in the repo for the public front page. The shelves wear the shelf banner.
+  $('.stage img').src=BASE+'heroes/shelf-banner.webp';
   const now=new Date(),month=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
   const spotlight=sorted.filter(d=>d.spotlight), drops=sorted.filter(d=>d.dropMonth===month);
   const slides=[...spotlight.map(d=>['Spotlight',d]),...drops.filter(d=>!spotlight.includes(d)).map(d=>['This month’s drop',d])];
