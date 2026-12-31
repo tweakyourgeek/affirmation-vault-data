@@ -7,32 +7,44 @@
   var h=document.querySelector('.pub-showcase__header');
   if(h)h.style.setProperty('--ds-hero','url("https://cdn.jsdelivr.net/gh/tweakyourgeek/affirmation-vault-data@7329a5f/heroes/storefront-'+s+'.webp")');
 })();
-/* The Drops: one Teachery section per month. Fold them into one shelf, newest first. A new month joins on its own. */
+/* The Drops: one Teachery section per month. Fold them into one shelf grid, newest first, grouped by year. A new month or year joins on its own. */
 (function(){
   var page=document.querySelector('.pub-showcase');if(!page)return;
   var drops=[].filter.call(page.querySelectorAll('.pub-showcase__section'),function(s){var h=s.querySelector('.pub-showcase__section-title');return h&&/^the drops\s*[:\u2013\u2014-]/i.test(h.textContent.trim())});
   if(drops.length<2)return;
   var first=drops[0],title=first.querySelector('.pub-showcase__section-title'),desc=null;
   drops.forEach(function(s){if(!desc)desc=s.querySelector('.pub-showcase__section-description')});
-  var row=document.createElement('div');row.className='ds-drops__row';row.tabIndex=0;row.setAttribute('role','group');row.setAttribute('aria-label','Monthly drops, newest first');
+  var years=[],byYear={};
   drops.slice().reverse().forEach(function(s){
     var t=s.querySelector('.pub-showcase__section-title').textContent.replace(/^[^:\u2013\u2014-]*[:\u2013\u2014-]\s*/,'').trim();
+    var y=(/(\d{4})/.exec(t)||[])[1]||'More';
     var tile=document.createElement('div');tile.className='ds-drop';
     var lk=s.querySelector('.pub-showcase__locked');
     if(lk||s.querySelector('.pub-showcase__locked-badge'))tile.classList.add('ds-drop--locked');
     var chip=document.createElement('p');chip.className='ds-drop__month';chip.textContent=t;tile.appendChild(chip);
     [].forEach.call(s.querySelectorAll('.pub-showcase__card'),function(c){tile.appendChild(c)});
     if(lk)tile.appendChild(lk);
-    row.appendChild(tile);
+    if(!byYear[y]){byYear[y]=[];years.push(y)}
+    byYear[y].push(tile);
   });
   [].forEach.call(first.querySelectorAll('.pub-showcase__items'),function(x){x.remove()});
-  title.textContent='The Drops';
-  first.id='the-drops';
-  first.appendChild(row);
-  var rail=document.createElement('div');rail.className='ds-drops__rail';first.appendChild(rail);
-  if(drops.length>2){var hint=document.createElement('p');hint.className='ds-drops__hint';hint.textContent='Newest first. Scroll sideways for earlier months.';first.insertBefore(hint,row)}
+  title.textContent='The Drops';first.id='the-drops';
+  var wrap=document.createElement('div');wrap.className='ds-drops';
+  years.forEach(function(y,i){
+    var grid=document.createElement('div');grid.className='ds-drops__grid';
+    byYear[y].forEach(function(t){grid.appendChild(t)});
+    var shelf=document.createElement('div');shelf.className='ds-drops__shelf';shelf.appendChild(grid);
+    var rail=document.createElement('div');rail.className='ds-drops__rail';shelf.appendChild(rail);
+    if(years.length===1){wrap.appendChild(shelf);return}
+    var d=document.createElement('details');d.className='ds-year';if(i===0)d.open=true;
+    var n=byYear[y].length,sm=document.createElement('summary');
+    sm.innerHTML='<span class="ds-year__n"></span><span class="ds-year__c"></span>';
+    sm.firstChild.textContent=y;sm.lastChild.textContent=n+(n===1?' drop':' drops');
+    d.appendChild(sm);d.appendChild(shelf);wrap.appendChild(d);
+  });
+  first.appendChild(wrap);
   drops.slice(1).forEach(function(s){s.remove()});
-  if(desc&&desc.parentNode!==first){first.insertBefore(desc,row)}
+  if(desc&&desc.parentNode!==first){first.insertBefore(desc,wrap)}
 })();
 (function(){
   var page=document.querySelector('.pub-showcase');if(!page||document.querySelector('.ds-nav'))return;
