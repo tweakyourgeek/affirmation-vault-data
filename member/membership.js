@@ -1,4 +1,11 @@
 /* Deck Shoppe membership page: section navigation. Stores and sends nothing. */
+/* The storefront follows the seasons: winter Dec-Feb, spring Mar-May, summer Jun-Aug, autumn Sep-Nov. */
+(function(){
+  var m=(new Date()).getMonth(),q=/[?&]season=(winter|spring|summer|autumn)/.exec(location.search);
+  var s=q?q[1]:(m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn');
+  var h=document.querySelector('.pub-showcase__header');
+  if(h)h.style.setProperty('--ds-hero','url("https://cdn.jsdelivr.net/gh/tweakyourgeek/affirmation-vault-data@7329a5f/heroes/storefront-'+s+'.webp")');
+})();
 (function(){
   var page=document.querySelector('.pub-showcase');if(!page||document.querySelector('.ds-nav'))return;
   var secs=[].slice.call(page.querySelectorAll('.pub-showcase__section')).filter(function(s){return s.querySelector('.pub-showcase__section-title')});
