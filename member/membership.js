@@ -6,6 +6,33 @@
   var h=document.querySelector('.pub-showcase__header');
   if(h)h.style.setProperty('--ds-hero','url("https://cdn.jsdelivr.net/gh/tweakyourgeek/affirmation-vault-data@7329a5f/heroes/storefront-'+s+'.webp")');
 })();
+/* The Drops: one Teachery section per month. Fold them into one shelf, newest first. A new month joins on its own. */
+(function(){
+  var page=document.querySelector('.pub-showcase');if(!page)return;
+  var drops=[].filter.call(page.querySelectorAll('.pub-showcase__section'),function(s){var h=s.querySelector('.pub-showcase__section-title');return h&&/^the drops\s*[:\u2013\u2014-]/i.test(h.textContent.trim())});
+  if(drops.length<2)return;
+  var first=drops[0],title=first.querySelector('.pub-showcase__section-title'),desc=null;
+  drops.forEach(function(s){if(!desc)desc=s.querySelector('.pub-showcase__section-description')});
+  var row=document.createElement('div');row.className='ds-drops__row';row.tabIndex=0;row.setAttribute('role','group');row.setAttribute('aria-label','Monthly drops, newest first');
+  drops.slice().reverse().forEach(function(s){
+    var t=s.querySelector('.pub-showcase__section-title').textContent.replace(/^[^:\u2013\u2014-]*[:\u2013\u2014-]\s*/,'').trim();
+    var tile=document.createElement('div');tile.className='ds-drop';
+    var lk=s.querySelector('.pub-showcase__locked');
+    if(lk||s.querySelector('.pub-showcase__locked-badge'))tile.classList.add('ds-drop--locked');
+    var chip=document.createElement('p');chip.className='ds-drop__month';chip.textContent=t;tile.appendChild(chip);
+    [].forEach.call(s.querySelectorAll('.pub-showcase__card'),function(c){tile.appendChild(c)});
+    if(lk)tile.appendChild(lk);
+    row.appendChild(tile);
+  });
+  [].forEach.call(first.querySelectorAll('.pub-showcase__items'),function(x){x.remove()});
+  title.textContent='The Drops';
+  first.id='the-drops';
+  first.appendChild(row);
+  var rail=document.createElement('div');rail.className='ds-drops__rail';first.appendChild(rail);
+  if(drops.length>2){var hint=document.createElement('p');hint.className='ds-drops__hint';hint.textContent='Newest first. Scroll sideways for earlier months.';first.insertBefore(hint,row)}
+  drops.slice(1).forEach(function(s){s.remove()});
+  if(desc&&desc.parentNode!==first){first.insertBefore(desc,row)}
+})();
 (function(){
   var page=document.querySelector('.pub-showcase');if(!page||document.querySelector('.ds-nav'))return;
   var secs=[].slice.call(page.querySelectorAll('.pub-showcase__section')).filter(function(s){return s.querySelector('.pub-showcase__section-title')});
