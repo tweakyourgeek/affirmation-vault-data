@@ -216,6 +216,28 @@
   ]
  },
  {
+  "id": "recAXeE1kFlWMN66u",
+  "name": "Mindset Shift Affirmations",
+  "theme": "Mindset Shift",
+  "widgetKey": "mindset-shift",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/u9lylfz4lqhu89u6pvyav1bwbllk",
+  "added": "2026-12-31",
+  "swatches": [
+   "#e6e3f3",
+   "#9a92c5",
+   "#4a3f7a"
+  ],
+  "spotlight": false,
+  "dropMonth": "2027-01",
+  "exclusive": false,
+  "pairsWith": [
+   "Growth Mindset Affirmation Cards",
+   "Positive Thought Affirmation Cards"
+  ]
+ },
+ {
   "id": "recC70V5kNHpxAdgE",
   "name": "Enneagram Type Profile Cards",
   "theme": "Enneagram",
@@ -324,6 +346,28 @@
   ]
  },
  {
+  "id": "recGCwnRmAj17kg0D",
+  "name": "Fear Conquering Affirmations",
+  "theme": "Fear Conquering",
+  "widgetKey": "fear-conquering",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/gvrt8vbimf9v4tsoucbe2a46gg7h",
+  "added": "2026-12-31",
+  "swatches": [
+   "#dde6ef",
+   "#8aa4c0",
+   "#2f4a66"
+  ],
+  "spotlight": false,
+  "dropMonth": "2027-01",
+  "exclusive": false,
+  "pairsWith": [
+   "Anxiety Affirmation Cards",
+   "Mindfulness Affirmation Cards"
+  ]
+ },
+ {
   "id": "recGGVVN2mHY4Tdzm",
   "name": "I AM Healing Affirmation Cards",
   "theme": "Healing",
@@ -363,6 +407,28 @@
   "pairsWith": [
    "Goddess Correspondence Cards",
    "Wheel of the Year Altar Cards"
+  ]
+ },
+ {
+  "id": "recHq5piaLWhEMPpi",
+  "name": "Money Affirmation Cards",
+  "theme": "Money",
+  "widgetKey": "money",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/2hblahmbinm8r05q2t6ma0yawgyq",
+  "added": "2026-12-31",
+  "swatches": [
+   "#f6efd2",
+   "#c9b661",
+   "#7a6212"
+  ],
+  "spotlight": false,
+  "dropMonth": "2027-01",
+  "exclusive": false,
+  "pairsWith": [
+   "Manifestation Affirmation Cards",
+   "Business Affirmation Cards"
   ]
  },
  {
@@ -538,6 +604,28 @@
   ]
  },
  {
+  "id": "recXiTHW7LDS6dwkY",
+  "name": "Habit Formation Affirmations",
+  "theme": "Habit Formation",
+  "widgetKey": "habit-formation",
+  "season": "Winter",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/n2a9flectjzuupyl38akujkts1c0",
+  "added": "2026-12-31",
+  "swatches": [
+   "#f3e8d6",
+   "#c49a69",
+   "#8a5a2b"
+  ],
+  "spotlight": false,
+  "dropMonth": "2027-01",
+  "exclusive": false,
+  "pairsWith": [
+   "Habits Affirmation Cards",
+   "Growth Mindset Affirmation Cards"
+  ]
+ },
+ {
   "id": "recXq20CzvfWofyJF",
   "name": "New Mama Affirmation Cards",
   "theme": "New Mama",
@@ -578,6 +666,28 @@
   "pairsWith": [
    "Goddess Correspondence Cards",
    "I AM Healing Affirmation Cards"
+  ]
+ },
+ {
+  "id": "recabsPRuPz0adNOD",
+  "name": "Intentions Affirmation Cards",
+  "theme": "Intentions",
+  "widgetKey": "intentions",
+  "season": "Winter",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/dfkxau94pm1940klajz6nvzb6lvy",
+  "added": "2026-12-31",
+  "swatches": [
+   "#e4ebe6",
+   "#8fa599",
+   "#4f6a5c"
+  ],
+  "spotlight": false,
+  "dropMonth": "2027-01",
+  "exclusive": false,
+  "pairsWith": [
+   "Mindfulness Affirmation Cards",
+   "Habits Affirmation Cards"
   ]
  },
  {
@@ -879,6 +989,28 @@
   "pairsWith": [
    "Business Affirmation Cards",
    "Abundance & Manifestation Affirmation Cards"
+  ]
+ },
+ {
+  "id": "recthwiQBs3kyMnw1",
+  "name": "Self Esteem Affirmation Cards",
+  "theme": "Self Esteem",
+  "widgetKey": "self-esteem",
+  "season": "Year-round",
+  "license": "use-anywhere",
+  "cover": "https://d2t2dci1xo5aii.cloudfront.net/o3ao4q0rzpiu6m7npso687aycdz2",
+  "added": "2026-12-31",
+  "swatches": [
+   "#f6e0e6",
+   "#d08aa1",
+   "#8a3550"
+  ],
+  "spotlight": false,
+  "dropMonth": "2027-01",
+  "exclusive": false,
+  "pairsWith": [
+   "Self Love Affirmation Cards",
+   "Self Care Affirmation Cards"
   ]
  },
  {
