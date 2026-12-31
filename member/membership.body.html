@@ -46,6 +46,31 @@
   drops.slice(1).forEach(function(s){s.remove()});
   if(desc&&desc.parentNode!==first){first.insertBefore(desc,wrap)}
 })();
+/* Always Yours: the permanent shelves (Core Collection, Seasonal, Spirituality & Woo) share one shelf (the annual plan). The Bonus Drawer stays on its own. Sections stay separate in Teachery. */
+(function(){
+  var page=document.querySelector('.pub-showcase');if(!page)return;
+  var want=[/^the core collection$/i,/^seasonal,?\s*spirituality/i];
+  var secs=[].filter.call(page.querySelectorAll('.pub-showcase__section'),function(s){var h=s.querySelector('.pub-showcase__section-title');var t=h?h.textContent.trim():'';return want.some(function(r){return r.test(t)})});
+  if(secs.length<2)return;
+  var first=secs[0],title=first.querySelector('.pub-showcase__section-title');
+  var grid=document.createElement('div');grid.className='ds-drops__grid';
+  secs.forEach(function(s){
+    var tile=document.createElement('div');tile.className='ds-drop';
+    var lk=s.querySelector('.pub-showcase__locked');
+    if(lk||s.querySelector('.pub-showcase__locked-badge'))tile.classList.add('ds-drop--locked');
+    [].forEach.call(s.querySelectorAll('.pub-showcase__card'),function(c){tile.appendChild(c)});
+    if(lk)tile.appendChild(lk);
+    grid.appendChild(tile);
+  });
+  [].forEach.call(first.querySelectorAll('.pub-showcase__items,.pub-showcase__section-description'),function(x){x.remove()});
+  title.textContent='Always Yours';first.id='always-yours';
+  var d=document.createElement('p');d.className='pub-showcase__section-description';d.textContent='Both of these shelves come with the annual plan.';
+  first.appendChild(d);
+  var shelf=document.createElement('div');shelf.className='ds-drops__shelf';shelf.appendChild(grid);
+  var rail=document.createElement('div');rail.className='ds-drops__rail';shelf.appendChild(rail);
+  first.appendChild(shelf);
+  secs.slice(1).forEach(function(s){s.remove()});
+})();
 (function(){
   var page=document.querySelector('.pub-showcase');if(!page||document.querySelector('.ds-nav'))return;
   var secs=[].slice.call(page.querySelectorAll('.pub-showcase__section')).filter(function(s){return s.querySelector('.pub-showcase__section-title')});
