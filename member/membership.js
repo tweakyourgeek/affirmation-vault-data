@@ -1,5 +1,4 @@
-<!-- The Deck Shoppe membership page: builds the section navigation from whatever sections are on the page. Nothing here stores or sends anything. -->
-<script>
+/* Deck Shoppe membership page: section navigation. Stores and sends nothing. */
 (function(){
   var page=document.querySelector('.pub-showcase');if(!page||document.querySelector('.ds-nav'))return;
   var secs=[].slice.call(page.querySelectorAll('.pub-showcase__section')).filter(function(s){return s.querySelector('.pub-showcase__section-title')});
@@ -29,4 +28,3 @@
     secs.forEach(function(s){io.observe(s)});
   }
 })();
-</script>
